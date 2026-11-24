@@ -2,7 +2,7 @@
 
 <div align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,php,spring,nodejs,react,mysql,postgres,mongodb,git,docker" />
+    <img src="https://skillicons.dev/icons?i=java,python,typescript,spring,nodejs,react,mysql,postgres,mongodb,git,docker" />
 </a>
 </div>
 
