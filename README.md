@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EBE2CC,35:DED6C1,70:CFC6B1,100:B7B09E&height=220&section=header&text=Nazir%20Sharifi&fontSize=54&fontColor=4A4436&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Aachen%2C%20Germany&descSize=18&descColor=5F5847&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EBE2CC,35:DED6C1,70:CFC6B1,100:B7B09E&height=220&section=header&text=Nazir%20Sharifi&fontSize=54&fontColor=4A4436&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%C2%B7%20Germany&descSize=18&descColor=5F5847&descAlignY=60" width="100%" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Aachen,_Germany-B7B09E?style=for-the-badge&logo=googlemaps&logoColor=3D382B" />
+<img src="https://img.shields.io/badge/Germany-B7B09E?style=for-the-badge&logo=googlemaps&logoColor=3D382B" />
 <img src="https://img.shields.io/badge/Web-DED6C1?style=for-the-badge&labelColor=CFC6B1" />
 <img src="https://img.shields.io/badge/DevOps-DED6C1?style=for-the-badge&labelColor=CFC6B1" />
 <img src="https://img.shields.io/badge/AI-DED6C1?style=for-the-badge&labelColor=CFC6B1" />
 
 <br/><br/>
 
-<b>Software engineer</b> based in Aachen, crafting fast, intuitive web applications and
+<b>Software engineer</b> based in Germany, crafting fast, intuitive web applications and
 intelligent systems.<br/>
 Currently exploring <b>DevOps</b>: containers, orchestration and automated delivery pipelines.
 
